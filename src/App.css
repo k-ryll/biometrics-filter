@@ -1,0 +1,159 @@
+.app {
+  text-align: left;
+  padding: 28px 32px 48px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .app {
+    padding: 20px 20px 40px;
+  }
+}
+
+.app-header h1 {
+  font-size: 32px;
+  letter-spacing: -0.5px;
+  margin: 0 0 12px;
+}
+
+@media (max-width: 1024px) {
+  .app-header h1 {
+    font-size: 26px;
+  }
+}
+
+.app-lead {
+  margin: 0 0 28px;
+  max-width: 52ch;
+}
+
+.attlog-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.attlog-field label {
+  display: block;
+  font-weight: 500;
+  color: var(--text-h);
+  margin-bottom: 6px;
+}
+
+.attlog-hint {
+  font-size: 15px;
+  margin: 0 0 8px;
+  opacity: 0.92;
+}
+
+.attlog-input,
+.attlog-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.attlog-input:focus,
+.attlog-textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.attlog-textarea {
+  resize: vertical;
+  min-height: 180px;
+}
+
+.attlog-textarea--readonly {
+  background: var(--code-bg);
+}
+
+.attlog-toolbar {
+  margin-bottom: 8px;
+}
+
+.attlog-file-label {
+  display: inline-flex;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: var(--accent-bg);
+  border: 1px solid transparent;
+}
+
+.attlog-file-label:hover {
+  border-color: var(--accent-border);
+}
+
+.attlog-file-label input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.attlog-out-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.attlog-out-header label {
+  margin-bottom: 0;
+}
+
+.attlog-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.attlog-copy,
+.attlog-export {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  cursor: pointer;
+}
+
+.attlog-export {
+  color: var(--text-h);
+  background: var(--code-bg);
+  border-color: var(--border);
+}
+
+.attlog-export:not(:disabled):hover {
+  border-color: var(--accent-border);
+}
+
+.attlog-copy:disabled,
+.attlog-export:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.attlog-copy:not(:disabled):hover {
+  filter: brightness(1.05);
+}
